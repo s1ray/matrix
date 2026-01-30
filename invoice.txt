@@ -1,0 +1,3 @@
+Pos.  |         Unit price |           Discount |   Discounted price |           Quantity |              Total
+1     |             36.50$ |             99.00% |              0.37$ |                531 |            193.82$
+                                                              Total:                  531 |            193.82$
